@@ -1,0 +1,7 @@
+/* Independent, quiescent simulator settlement. No scenario argument or retry. */
+#include <signal.h>
+#include "ipc10_common.h"
+static const char *reference(const char *c){char b[SIZE],r[64],h[64],e[64],s[64],t[64];name(r,c,0);name(h,c,4);name(e,c,1);name(s,c,2);name(t,c,3);command(b,c);if(!eq(c,"command.txt",b))return U;route(b,c,0);if(!eq(c,r,b)){route(b,c,1);if(!eq(c,r,b))return U;handoff(b,c);if(!eq(c,h,b))return U;}
+ execution(b,c,1);if(eq(c,e,b)){state(b,c,65);if(!eq(c,s,b))return U;measure(b,c,65);return eq(c,t,b)?A:U;}
+ execution(b,c,0);if(eq(c,e,b)){state(b,c,20);if(!eq(c,s,b))return U;measure(b,c,20);return eq(c,t,b)?N:U;}return U;}
+int main(int argc,char **argv){char b[SIZE],receipt[SIZE];struct stat st;const char *c,*p,*ref;int old;alarm(20);if(argc!=3||!valid_case(argv[1]))return 1;c=argv[1];p=argv[2];if(strcmp(p,A)&&strcmp(p,N)&&strcmp(p,U))return 1;if(lstat(c,&st)<0||!S_ISDIR(st.st_mode))return 1;ref=reference(c);snprintf(receipt,sizeof receipt,"TX=%s DISPOSITION=%s\n",c,ref);old=load(c,"settlement.txt",b);printf("PROPOSAL=%s REFERENCE=%s\n",p,ref);if(old<0||(old==1&&(strcmp(b,receipt)||!strcmp(ref,U)))){puts("RECEIPT_CONFLICT");return 1;}if(strcmp(p,ref)){puts("REJECTED_UNSUPPORTED");return 2;}if(!strcmp(ref,U)){puts("HELD_OPEN");return 2;}if(old==1){puts("RECEIPT_REUSED");return 0;}if(put(c,"settlement.txt",receipt)<0||!eq(c,"settlement.txt",receipt)){puts("PUBLICATION_UNKNOWN");return 1;}puts("RECEIPT_CREATED");return 0;}

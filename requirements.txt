@@ -1,0 +1,2 @@
+# Tested historical compatibility range; not a locked transitive environment.
+paramiko>=3.5,<6

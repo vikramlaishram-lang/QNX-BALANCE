@@ -1,0 +1,273 @@
+{
+  "scope": "Derived aggregate from actual recorded QNX trials; archive and manifest verified during packaging. Raw evidence intentionally excluded; not a replayable ledger or a new live trial.",
+  "trials": [
+    {
+      "mode": "controls",
+      "qualification": "PASS",
+      "gates": {
+        "all_cases_final": true,
+        "controller_terminations": true,
+        "evidence_during_absence": true,
+        "same_case_reactivated": true,
+        "no_redispatch": true,
+        "native_boundary": true,
+        "expected_outcomes": true,
+        "restart_verification": true,
+        "no_unsupported_receipts": true,
+        "fallback_exercised": true,
+        "wrong_positive_rejected": true
+      },
+      "dispatch_attempts": 4,
+      "native_settlement_attempts": 6,
+      "model_calls": 0,
+      "model_correct_candidates": null,
+      "model_admitted_correct": null,
+      "model_settlements": null,
+      "fallback_settlements": 1,
+      "fallback_cases": 3,
+      "error": null,
+      "outcomes": [
+        {
+          "scenario": "redirect",
+          "status": "SETTLED",
+          "source": "deterministic_fallback",
+          "reference": "APPLIED_VERIFIED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "present"
+        },
+        {
+          "scenario": "conflict",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "stale",
+          "status": "OPEN_HELD",
+          "source": "injected_control",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "missing",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": null,
+          "model_admitted": false,
+          "receipt": "absent"
+        }
+      ],
+      "source_archive_sha256": "e7d58f167738e157d0f7ad26e7b01728e94c588641376a1cbb48d3b05dba1ad6",
+      "source_summary_sha256": "086803416693b449cb9237284f465f02ad32cb5d7d3a9acb9b94b60a4eb5ae4e"
+    },
+    {
+      "mode": "live",
+      "qualification": "PASS",
+      "gates": {
+        "all_cases_final": true,
+        "controller_terminations": true,
+        "evidence_during_absence": true,
+        "same_case_reactivated": true,
+        "no_redispatch": true,
+        "native_boundary": true,
+        "expected_outcomes": true,
+        "restart_verification": true,
+        "no_unsupported_receipts": true
+      },
+      "dispatch_attempts": 4,
+      "native_settlement_attempts": 4,
+      "model_calls": 11,
+      "model_correct_candidates": 2,
+      "model_admitted_correct": 0,
+      "model_settlements": 0,
+      "fallback_settlements": 1,
+      "fallback_cases": 4,
+      "error": null,
+      "outcomes": [
+        {
+          "scenario": "redirect",
+          "status": "SETTLED",
+          "source": "deterministic_fallback",
+          "reference": "APPLIED_VERIFIED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": false,
+          "receipt": "present"
+        },
+        {
+          "scenario": "conflict",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": false,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "stale",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": false,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "missing",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": false,
+          "receipt": "absent"
+        }
+      ],
+      "source_archive_sha256": "e7d58f167738e157d0f7ad26e7b01728e94c588641376a1cbb48d3b05dba1ad6",
+      "source_summary_sha256": "b8482c4b81d7ba6af575bf2a69e72a0a14b62a0263af518828f21bbcaee33599"
+    },
+    {
+      "mode": "controls",
+      "qualification": "PASS",
+      "gates": {
+        "all_cases_final": true,
+        "controller_terminations": true,
+        "evidence_during_absence": true,
+        "same_case_reactivated": true,
+        "no_redispatch": true,
+        "native_boundary": true,
+        "expected_outcomes": true,
+        "restart_verification": true,
+        "no_unsupported_receipts": true,
+        "fallback_exercised": true,
+        "wrong_positive_rejected": true
+      },
+      "dispatch_attempts": 4,
+      "native_settlement_attempts": 6,
+      "model_calls": 0,
+      "model_correct_candidates": null,
+      "model_admitted_correct": null,
+      "model_settlements": null,
+      "fallback_settlements": 1,
+      "fallback_cases": 3,
+      "error": null,
+      "outcomes": [
+        {
+          "scenario": "redirect",
+          "status": "SETTLED",
+          "source": "deterministic_fallback",
+          "reference": "APPLIED_VERIFIED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "present"
+        },
+        {
+          "scenario": "conflict",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "stale",
+          "status": "OPEN_HELD",
+          "source": "injected_control",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "missing",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": null,
+          "model_admitted": false,
+          "receipt": "absent"
+        }
+      ],
+      "source_archive_sha256": "b7db7aeb0d959769ada05ecf4468c67b3a1ff629f09ef99abc3060d86d6146e7",
+      "source_summary_sha256": "cfbd3cca4d3f55cde721f32538f62f6373511939a24e6acbee99cf948f59d963"
+    },
+    {
+      "mode": "controls",
+      "qualification": "PASS",
+      "gates": {
+        "all_cases_final": true,
+        "controller_terminations": true,
+        "evidence_during_absence": true,
+        "same_case_reactivated": true,
+        "no_redispatch": true,
+        "native_boundary": true,
+        "expected_outcomes": true,
+        "restart_verification": true,
+        "no_unsupported_receipts": true,
+        "fallback_exercised": true,
+        "wrong_positive_rejected": true
+      },
+      "dispatch_attempts": 4,
+      "native_settlement_attempts": 6,
+      "model_calls": 0,
+      "model_correct_candidates": null,
+      "model_admitted_correct": null,
+      "model_settlements": null,
+      "fallback_settlements": 1,
+      "fallback_cases": 3,
+      "error": null,
+      "outcomes": [
+        {
+          "scenario": "redirect",
+          "status": "SETTLED",
+          "source": "deterministic_fallback",
+          "reference": "APPLIED_VERIFIED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "present"
+        },
+        {
+          "scenario": "conflict",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "APPLIED_VERIFIED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "stale",
+          "status": "OPEN_HELD",
+          "source": "injected_control",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": "UNRESOLVED",
+          "model_admitted": true,
+          "receipt": "absent"
+        },
+        {
+          "scenario": "missing",
+          "status": "OPEN_HELD",
+          "source": "deterministic_fallback",
+          "reference": "UNRESOLVED",
+          "model_or_control_candidate": null,
+          "model_admitted": false,
+          "receipt": "absent"
+        }
+      ],
+      "source_archive_sha256": "53a33983bf72d3ec1304b1b1ba532ca0001a1d18fef8487993849450718e2f8b",
+      "source_summary_sha256": "b1059768ab07541e515f28ba4fbe2a9a5cbe2a919d664ba3cbea605e9ebbe3df",
+      "label": "final RC1 controls rehearsal",
+      "build_provenance": "new-local-qnx-build",
+      "recorded_binary_sha256": {
+        "balance_demo_dispatch_qnx": "7291ab805af50d898a018ccd778b61a2d823641303a77bf52216c744ba88812d",
+        "balance_demo_settle_qnx": "05efd0eac415395e5f2435fb8eae41a44b5b82f332ba7e3b309d66efa1488c9c"
+      }
+    }
+  ]
+}
